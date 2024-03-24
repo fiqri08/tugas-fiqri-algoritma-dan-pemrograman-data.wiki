@@ -1,0 +1,1 @@
+[Algoritma Membuka Kaleng Sarden_fiqri nur hidayanto_230202754.txt](https://github.com/fiqri08/tugas-fiqri-algoritma-dan-pemrograman-data/files/14734390/Algoritma.Membuka.Kaleng.Sarden_fiqri.nur.hidayanto_230202754.txt)
